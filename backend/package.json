@@ -4,11 +4,16 @@
   "description": "Backend API for WebSense-AI Chrome Extension with spaCy NLP integration",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["websense", "ai", "nlp", "voice-control"],
+  "keywords": [
+    "websense",
+    "ai",
+    "nlp",
+    "voice-control"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {

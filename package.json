@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "cd extension && npm run dev",
-    "build": "cd extension && npm run build",
+    "dev": "node init && cd extension && npm run dev",
+    "build": "node init && cd extension && npm run build",
     "preview": "cd extension && npm run preview",
     "install:all": "npm install && cd extension && npm install && cd ../backend && npm install",
     "extension:dev": "cd extension && npm run dev",

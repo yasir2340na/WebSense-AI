@@ -20,6 +20,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 try:
     from chains.graph import invoke_form_filling
+import utils.transport
+import utils.session
 except ImportError as e:
     error_response = {
         "action": "error",
